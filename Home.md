@@ -1,1 +1,1 @@
-Welcome to the Guide-API wiki!
+[read the docs](http://guide-api.readthedocs.io/en/latest/)
