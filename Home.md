@@ -1,1 +1,1 @@
-[read the docs](http://guide-api.readthedocs.io/en/latest/)
+[read the docs](https://github.com/TeamAmeriFrance/Guide-API/wiki/read-the-docs)
